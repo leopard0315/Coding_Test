@@ -1,5 +1,4 @@
 def solution(nums):
-    answer = 0
     standard= len(nums) // 2
     set_nums = set(nums)
     
