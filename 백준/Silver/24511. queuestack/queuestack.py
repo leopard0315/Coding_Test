@@ -1,8 +1,9 @@
-from collections import deque
+# 2번째 방법
 
-# # 2번째 방법
-# import sys
-# input = sys.stdin.readline
+# deque
+from collections import deque
+import sys
+input = sys.stdin.readline
 
 # 입력
 N = int(input())
