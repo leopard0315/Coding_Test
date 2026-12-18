@@ -14,9 +14,9 @@ def solution(board, moves):
                 board[i][int(n)-1] = 0                
                 break
                 
-            # 2) 기계가 doll을 잡지 못한 경우
-            else:
-                pass
+            # # 2) 기계가 doll을 잡지 못한 경우
+            # else:
+            #     pass
         
         # 2. 기계가 bucket에 추가하는 코드
         if not bucket: # bucket 안에 원소가 없다면
