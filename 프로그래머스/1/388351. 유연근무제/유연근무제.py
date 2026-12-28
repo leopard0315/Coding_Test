@@ -21,10 +21,11 @@ def solution(schedules, timelogs, startday):
                 continue
             # 평일인 경우
             else:                
-                startday += 1
+                
                 if stand < int(j): # 출근희망시간 + 10 < 실제 출근 희망 시간
                     late = 1
                     # break
+                startday += 1
         # 만약 지각이 한번도 없다면 추가한다.
         # 지각이 한번이라도 있다면 late변수가 1로 바뀌어있을것
         if late == 0:
