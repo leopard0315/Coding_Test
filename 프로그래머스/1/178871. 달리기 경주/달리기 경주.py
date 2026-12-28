@@ -1,6 +1,5 @@
 # 답은 맞는데 시간초과가 남 -> 알고리즘 효율성 문제
 # 딕셔너리를 통해서 해결하자 -> 시간복잡도 O(1)
-
 def solution(players, callings):
     races = {}
     num = 0
