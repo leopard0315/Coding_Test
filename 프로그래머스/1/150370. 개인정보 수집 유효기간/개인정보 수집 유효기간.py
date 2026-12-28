@@ -1,7 +1,6 @@
 def solution(today, terms, privacies):
     result = []
     today = list(map(int,today.split('.'))) # 현재 날짜
-    print(today)
     num = 1
     for i in privacies:
         collection_date, term_type = i.split()
@@ -18,7 +17,6 @@ def solution(today, terms, privacies):
                     date[1] = date[1] % 12
                 break
         
-        print(date) # 유효기간 날짜 
         # 결국 현재날짜가 유효기간 날짜보다 크거나 같으면 파기해야함
         if today[0] > date[0]:
             result.append(num)
