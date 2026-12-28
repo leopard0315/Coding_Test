@@ -5,7 +5,7 @@ def solution(schedules, timelogs, startday):
     
     answer = 0
     for i in range(len(timelogs)):
-        late = 0 # 0: 지각안함, 1: 지각함
+        late = False # 0: 지각안함, 1: 지각함
         stand = schedules[i] + 10
         if (stand % 100) >= 60:
             stand = (stand // 100 + 1) * 100 + (stand % 100) % 60
@@ -21,13 +21,13 @@ def solution(schedules, timelogs, startday):
                 continue
             # 평일인 경우
             else:                
-                
-                if stand < int(j): # 출근희망시간 + 10 < 실제 출근 희망 시간
-                    late = 1
+                if stand < int(j): # 출근희망시간 + 10 < 실제 직원 출근 시간
+                    late = True
                     # break
                 startday += 1
+                
         # 만약 지각이 한번도 없다면 추가한다.
         # 지각이 한번이라도 있다면 late변수가 1로 바뀌어있을것
-        if late == 0:
+        if late == False:
             answer += 1
     return answer
